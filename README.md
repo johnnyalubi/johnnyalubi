@@ -4,7 +4,7 @@
 
 - 🔭 I’m currently working on [Loan-Management-System](https://github.com/josephluwizhi58-rgb/Loan-Management-System)
 
-- 🌱 I’m currently learning **Java, Python, Networking, MySQL, Web**
+- 🌱 I’m currently learning **COMPUTER SCIENCE**
 
 - 📫 How to reach me **johnalubic@gmail.com**
 
